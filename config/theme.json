@@ -1,0 +1,17 @@
+{
+  "name": "cyber_dark",
+  "colors": {
+    "primary":    "bright_cyan",
+    "secondary":  "blue",
+    "accent":     "yellow",
+    "success":    "green",
+    "warning":    "yellow",
+    "error":      "red",
+    "dim":        "dim white",
+    "border":     "bright_blue",
+    "header":     "bold cyan",
+    "title":      "bold white"
+  },
+  "banner_color": "cyan",
+  "box_style": "ROUNDED"
+}

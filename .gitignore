@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+logs/
+exports/
+
+config/history.json
+config/stats.json
+config/settings.json
+
+.env
